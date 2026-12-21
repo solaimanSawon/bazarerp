@@ -2,7 +2,7 @@
 
 A complete, multi-branch ERP demo for Bangladeshi trading businesses: inventory, purchase, sales, accounts, HR and approval workflows in one calm, professional workspace.
 
-> **Live Demo:** <!-- LIVE-URL: fill after Vercel deploy --> _coming soon (Vercel)_
+> **Live Demo:** https://bazarerp.vercel.app
 >
 > All data is fictional. The demo dataset resets on server restart, and there is a **Reset demo data** button in the sidebar.
 
