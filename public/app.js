@@ -578,3 +578,6 @@ window.show=show; window.closeModal=closeModal;
 
 /* boot */
 if(token&&user){ api("/api/me").then(()=>enterApp()).catch(()=>{ token="";user=null; }); }
+
+/* demo auto-login for portfolio screenshots: /?demo=1 */
+if(new URLSearchParams(location.search).get("demo")==="1"){setTimeout(()=>{const b=document.querySelector("[data-demo],[data-fill]");if(b){b.click();const f=document.querySelector("#loginForm");if(f&&b.hasAttribute("data-fill"))f.requestSubmit();}},300);}
