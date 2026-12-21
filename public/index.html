@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BazarERP — SME Trading & Distribution ERP</title>
+<meta name="description" content="BazarERP: inventory, purchase, sales, accounts, HR and approvals for Bangladeshi SMEs. Portfolio demo with fictional data.">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginView" class="login-wrap">
+  <div class="login-card">
+    <div class="brand big"><span class="brand-mark">B</span><div><h1>BazarERP</h1><p>SME Trading &amp; Distribution ERP</p></div></div>
+    <p class="muted">Inventory · Purchase · Sales · Accounts · HR · Approvals — one calm workspace for a multi-branch trading business.</p>
+    <form id="loginForm">
+      <label>Email<input type="email" id="loginEmail" required placeholder="admin@bazarerp.app"></label>
+      <label>Password<input type="password" id="loginPassword" required placeholder="••••••••"></label>
+      <p id="loginError" class="error"></p>
+      <button class="btn primary block" type="submit">Log in</button>
+    </form>
+    <div class="demo-box">
+      <p><strong>Demo accounts</strong> — click to fill:</p>
+      <button class="chip" data-fill="admin@bazarerp.app|Admin@123">Admin</button>
+      <button class="chip" data-fill="manager@bazarerp.app|Manager@123">Manager</button>
+      <button class="chip" data-fill="staff@bazarerp.app|Staff@123">Staff</button>
+      <p class="muted small">admin@bazarerp.app / Admin@123 · manager@bazarerp.app / Manager@123 · staff@bazarerp.app / Staff@123</p>
+    </div>
+    <p class="muted small">Portfolio demo — all data is fictional and resets periodically.</p>
+  </div>
+</div>
+
+<!-- APP -->
+<div id="appView" class="app hidden">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><span class="brand-mark">B</span><div><strong>BazarERP</strong><small>Trading ERP</small></div></div>
+    <nav id="nav"></nav>
+    <div class="side-foot">
+      <button class="btn ghost block" id="resetBtn">Reset demo data</button>
+      <p class="muted small">Fictional demo data</p>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn" id="menuBtn" aria-label="Menu">☰</button>
+      <h2 id="pageTitle">Dashboard</h2>
+      <div class="spacer"></div>
+      <span id="approvalBadge" class="badge hidden"></span>
+      <button class="icon-btn" id="themeBtn" title="Toggle theme">◐</button>
+      <div class="user-box"><div><strong id="userName"></strong><small id="userRole"></small></div>
+      <button class="btn small" id="logoutBtn">Log out</button></div>
+    </header>
+    <main id="content" class="content"></main>
+  </div>
+</div>
+
+<div id="modalWrap" class="modal-wrap hidden"><div class="modal" id="modal"></div></div>
+<div id="toast" class="toast hidden"></div>
+<div id="printArea" class="print-only"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

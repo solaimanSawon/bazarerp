@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.19.2"},"description":"BazarERP - SME trading and distribution ERP demo","engines":{"node":">=18"},"main":"server.js","name":"bazarerp","scripts":{"start":"node server.js","test":"node test.js"},"version":"1.0.0"}
